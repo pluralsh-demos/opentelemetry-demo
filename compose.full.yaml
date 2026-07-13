@@ -35,6 +35,8 @@ services:
         condition: service_started
       kafka:
         condition: service_healthy
+      astronomy-db:
+        condition: service_healthy
     logging:
       driver: "json-file"
       options:
