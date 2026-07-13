@@ -20,7 +20,7 @@ services:
     deploy:
       resources:
         limits:
-          memory: 160M
+          memory: 256M
     restart: unless-stopped
     environment:
       - KAFKA_ADDR
